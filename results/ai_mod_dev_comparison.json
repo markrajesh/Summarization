@@ -1,0 +1,88 @@
+{
+  "created_at_utc": "2026-11-28T15:16:41.809093+00:00",
+  "seed": 42,
+  "split": "dev",
+  "similarity_delta_threshold": 0.002,
+  "system_files": {
+    "baseline_tfidf": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\baseline_tfidf_dev_predictions.jsonl",
+    "stronger_mmr_lambda_0_70": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\mmr_dev_predictions.jsonl",
+    "ai_modified_mmr_lambda_0_80": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\mmr_ai_lambda_0_80_dev_predictions.jsonl"
+  },
+  "row_counts": {
+    "baseline_tfidf": 300,
+    "stronger_mmr_lambda_0_70": 300,
+    "ai_modified_mmr_lambda_0_80": 300
+  },
+  "metrics_by_system": {
+    "baseline_tfidf": {
+      "rouge1": 0.17584164460074253,
+      "rouge2": 0.029760762168747578,
+      "rougeL": 0.11649982092372947,
+      "coverage_proxy_rouge1_recall": 0.4042679822194355,
+      "redundancy_proxy_repeated_unigram_ratio": 0.2818733653924461,
+      "missing_info_proxy_one_minus_rougeL_recall": 0.728920102078028
+    },
+    "stronger_mmr_lambda_0_70": {
+      "rouge1": 0.1825051288460121,
+      "rouge2": 0.03171032221492073,
+      "rougeL": 0.11841826327397238,
+      "coverage_proxy_rouge1_recall": 0.41893764760773144,
+      "redundancy_proxy_repeated_unigram_ratio": 0.24997112932706633,
+      "missing_info_proxy_one_minus_rougeL_recall": 0.7244885934103205
+    },
+    "ai_modified_mmr_lambda_0_80": {
+      "rouge1": 0.17920249024630053,
+      "rouge2": 0.030730821609269446,
+      "rougeL": 0.11752956426553178,
+      "coverage_proxy_rouge1_recall": 0.4138050180891516,
+      "redundancy_proxy_repeated_unigram_ratio": 0.2618844592916124,
+      "missing_info_proxy_one_minus_rougeL_recall": 0.7246755307627972
+    }
+  },
+  "qualitative_proxies_note": "Coverage/redundancy/missing-info values are lightweight proxies for quick diagnostics, not a replacement for manual failure analysis.",
+  "comparison_ai_vs_stronger": {
+    "rouge1": {
+      "stronger": 0.1825051288460121,
+      "ai_modified": 0.17920249024630053,
+      "delta_ai_minus_stronger": -0.0033026385997115826,
+      "direction": "higher_is_better",
+      "status": "weakens"
+    },
+    "rouge2": {
+      "stronger": 0.03171032221492073,
+      "ai_modified": 0.030730821609269446,
+      "delta_ai_minus_stronger": -0.0009795006056512873,
+      "direction": "higher_is_better",
+      "status": "stays_similar"
+    },
+    "rougeL": {
+      "stronger": 0.11841826327397238,
+      "ai_modified": 0.11752956426553178,
+      "delta_ai_minus_stronger": -0.0008886990084406021,
+      "direction": "higher_is_better",
+      "status": "stays_similar"
+    },
+    "coverage_proxy_rouge1_recall": {
+      "stronger": 0.41893764760773144,
+      "ai_modified": 0.4138050180891516,
+      "delta_ai_minus_stronger": -0.005132629518579845,
+      "direction": "higher_is_better",
+      "status": "weakens"
+    },
+    "redundancy_proxy_repeated_unigram_ratio": {
+      "stronger": 0.24997112932706633,
+      "ai_modified": 0.2618844592916124,
+      "delta_ai_minus_stronger": 0.011913329964546082,
+      "direction": "lower_is_better",
+      "status": "weakens"
+    },
+    "missing_info_proxy_one_minus_rougeL_recall": {
+      "stronger": 0.7244885934103205,
+      "ai_modified": 0.7246755307627972,
+      "delta_ai_minus_stronger": 0.00018693735247676813,
+      "direction": "lower_is_better",
+      "status": "stays_similar"
+    }
+  },
+  "step18_decision": "modify_or_reject"
+}

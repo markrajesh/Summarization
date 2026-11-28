@@ -1,0 +1,27 @@
+{
+  "created_at_utc": "2026-11-28T15:18:58.463270+00:00",
+  "task": "step_19_finalize_ai_modified_system",
+  "inputs": {
+    "step16_decision_record": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\ai_step16_decision_record.json",
+    "step18_dev_report": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\ai_mod_dev_comparison.json"
+  },
+  "ai_informed_change_outcome": "modified_then_rejected_for_final_model",
+  "explanation": "The AI-informed candidate lambda=0.80 weakened dev ROUGE-1 and diagnostic proxies relative to the stronger lambda=0.70 system. Final frozen config keeps lambda=0.70.",
+  "step16_selected_candidate": {
+    "candidate_id": "lambda_dev_tuning",
+    "step_17_plan": "Implement dev-only lambda sweep with fixed preprocessing, summary length, and evaluation metrics; choose best dev setting and freeze before test."
+  },
+  "step18_key_comparison": {
+    "rouge1_status": "weakens",
+    "rouge1_delta": -0.0033026385997115826,
+    "coverage_proxy_status": "weakens",
+    "redundancy_proxy_status": "weakens"
+  },
+  "frozen_config_for_step20_test": {
+    "method": "mmr_tfidf_sentence_selection",
+    "lambda_relevance": 0.7,
+    "max_summary_sentences": 3
+  },
+  "frozen_output_tag_for_step20": "mmr_ai_final_lambda_0_70",
+  "tuning_policy": "No further tuning on test split; final config fixed before test evaluation."
+}

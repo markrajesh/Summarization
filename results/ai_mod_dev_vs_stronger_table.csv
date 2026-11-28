@@ -1,0 +1,7 @@
+metric,stronger_value,ai_modified_value,delta_ai_minus_stronger,status
+rouge1,0.182505,0.179202,-0.003303,weakens
+rouge2,0.031710,0.030731,-0.000980,stays_similar
+rougeL,0.118418,0.117530,-0.000889,stays_similar
+coverage_proxy_rouge1_recall,0.418938,0.413805,-0.005133,weakens
+redundancy_proxy_repeated_unigram_ratio,0.249971,0.261884,0.011913,weakens
+missing_info_proxy_one_minus_rougeL_recall,0.724489,0.724676,0.000187,stays_similar

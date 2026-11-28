@@ -1,0 +1,63 @@
+{
+  "created_at_utc": "2026-11-28T15:23:02.210597+00:00",
+  "seed": 42,
+  "split": "test",
+  "similarity_delta_threshold": 0.002,
+  "system_files": {
+    "baseline_tfidf": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\baseline_tfidf_test_predictions.jsonl",
+    "stronger_mmr_lambda_0_70": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\mmr_test_predictions.jsonl",
+    "ai_modified_final_lambda_0_70": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\mmr_ai_final_lambda_0_70_test_predictions.jsonl"
+  },
+  "row_counts": {
+    "baseline_tfidf": 300,
+    "stronger_mmr_lambda_0_70": 300,
+    "ai_modified_final_lambda_0_70": 300
+  },
+  "metrics_by_system": {
+    "baseline_tfidf": {
+      "rouge1": 0.17092787616433608,
+      "rouge2": 0.02990929054671407,
+      "rougeL": 0.1169382971683036
+    },
+    "stronger_mmr_lambda_0_70": {
+      "rouge1": 0.17684446720463867,
+      "rouge2": 0.031046635807682663,
+      "rougeL": 0.11747201724539923
+    },
+    "ai_modified_final_lambda_0_70": {
+      "rouge1": 0.17684446720463867,
+      "rouge2": 0.031046635807682663,
+      "rougeL": 0.11747201724539923
+    }
+  },
+  "metric_comparison": {
+    "rouge1": {
+      "baseline": 0.17092787616433608,
+      "stronger": 0.17684446720463867,
+      "ai_modified_final": 0.17684446720463867,
+      "delta_ai_minus_baseline": 0.005916591040302593,
+      "status_vs_baseline": "improves",
+      "delta_ai_minus_stronger": 0.0,
+      "status_vs_stronger": "stays_similar"
+    },
+    "rouge2": {
+      "baseline": 0.02990929054671407,
+      "stronger": 0.031046635807682663,
+      "ai_modified_final": 0.031046635807682663,
+      "delta_ai_minus_baseline": 0.001137345260968592,
+      "status_vs_baseline": "stays_similar",
+      "delta_ai_minus_stronger": 0.0,
+      "status_vs_stronger": "stays_similar"
+    },
+    "rougeL": {
+      "baseline": 0.1169382971683036,
+      "stronger": 0.11747201724539923,
+      "ai_modified_final": 0.11747201724539923,
+      "delta_ai_minus_baseline": 0.000533720077095623,
+      "status_vs_baseline": "stays_similar",
+      "delta_ai_minus_stronger": 0.0,
+      "status_vs_stronger": "stays_similar"
+    }
+  },
+  "uncertainty_note": "This extractive pipeline is deterministic for fixed data/config; repeated runs are not required."
+}

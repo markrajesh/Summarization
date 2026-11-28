@@ -1,0 +1,4 @@
+system,rouge1_f1,rouge2_f1,rougeL_f1,coverage_proxy_rouge1_recall,redundancy_proxy_repeated_unigram_ratio,missing_info_proxy_one_minus_rougeL_recall
+baseline_tfidf,0.175842,0.029761,0.116500,0.404268,0.281873,0.728920
+stronger_mmr_lambda_0_70,0.182505,0.031710,0.118418,0.418938,0.249971,0.724489
+ai_modified_mmr_lambda_0_80,0.179202,0.030731,0.117530,0.413805,0.261884,0.724676

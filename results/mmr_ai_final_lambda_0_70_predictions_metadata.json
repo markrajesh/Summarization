@@ -1,0 +1,22 @@
+{
+  "created_at_utc": "2026-11-28T15:22:41.001306+00:00",
+  "method": "mmr_tfidf_sentence_selection",
+  "seed": 42,
+  "config": {
+    "lambda_relevance": 0.7,
+    "max_summary_sentences": 3
+  },
+  "input_files": {
+    "test": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_test_preprocessed.jsonl"
+  },
+  "output_files": {
+    "test": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\mmr_ai_final_lambda_0_70_test_predictions.jsonl"
+  },
+  "stats_by_split": {
+    "test": {
+      "input_rows": 300,
+      "output_rows": 300
+    }
+  },
+  "output_tag": "mmr_ai_final_lambda_0_70"
+}

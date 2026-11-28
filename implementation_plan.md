@@ -252,31 +252,119 @@ Choose one of the following:
 ## Phase 4: AI-Informed Modification
 
 ### Task 16: Use AI as a design or debugging copilot
-- [ ] Ask AI to suggest one improvement to the pipeline or scoring method
-- [ ] Save the suggestion and the context in your notes
-- [ ] Decide whether the suggestion is worth testing
+- [x] Use AI in at least two explicit copilot roles for this phase:
+  - design critic (critique pipeline/evaluation design)
+  - debugging/improvement copilot (suggest a concrete upgrade)
+- [x] Collect at least 2 candidate modification ideas from AI, then choose 1 to test
+- [x] Record the prompt context, AI suggestion, your decision, and rationale in your decision notes
+- [x] Ensure the planned modification is implemented by you in code (AI is advisory only)
+- Completed with:
+  - Script: `src/record_ai_step16.py`
+  - Decision record artifact: `results/ai_step16_decision_record.json`
+  - AI roles used:
+    - design critic: suggested dev-only MMR lambda sweep
+    - debugging/improvement copilot: suggested keyword/entity coverage boost
+  - Candidate decisions:
+    - Selected for Step 17: `lambda_dev_tuning`
+    - Deferred: `keyword_entity_boost`
+  - Rationale for selected change:
+    - low implementation risk
+    - interpretable single-factor experiment
+    - compliant with dev-only selection before final test evaluation
 
 ### Task 17: Implement one AI-informed modification
 Recommended options:
-- [ ] Tune MMR lambda
+- [x] Tune MMR lambda
 - [ ] Change sentence count or summary length target
 - [ ] Add a named-entity or keyword boost
 - [ ] Try a query-focused variant
+- [x] Keep all other settings fixed so the effect of this one change is interpretable
+- [x] Keep the same preprocessing and split protocol as baseline/stronger system
+- Completed with:
+  - Script update: `src/run_mmr_system.py`
+  - Implementation details:
+    - Added configurable `--lambda-relevance` while preserving default behavior (`0.70`)
+    - Added `--max-summary-sentences`, `--splits`, and `--output-tag` for controlled variant runs
+    - Kept core MMR logic, preprocessing pipeline, and summary assembly unchanged
+  - AI-modified variant run (dev-only candidate for Step 18 evaluation):
+    - Command: `python src/run_mmr_system.py --splits dev --lambda-relevance 0.80 --output-tag mmr_ai_lambda_0_80`
+    - Outputs:
+      - `results/mmr_ai_lambda_0_80_dev_predictions.jsonl`
+      - `results/mmr_ai_lambda_0_80_predictions_metadata.json`
 
 ### Task 18: Test the AI-informed modification on development data
-- [ ] Evaluate the modified system on the dev split
-- [ ] Compare with the baseline and stronger system
-- [ ] Decide whether to keep, reject, or modify the suggested change
+- [x] Evaluate the modified system on the dev split
+- [x] Compare with both baseline and stronger system (same metrics/table format)
+- [x] Include brief qualitative checks (coverage, redundancy, missing key information)
+- [x] Decide whether to keep, reject, or modify the suggested change
+- [x] Do not tune against the test split
+- Completed with:
+  - Script: `src/evaluate_ai_modification_dev.py`
+  - Inputs:
+    - `results/baseline_tfidf_dev_predictions.jsonl`
+    - `results/mmr_dev_predictions.jsonl`
+    - `results/mmr_ai_lambda_0_80_dev_predictions.jsonl`
+  - Outputs:
+    - `results/ai_mod_dev_comparison.json`
+    - `results/ai_mod_dev_metrics_table.csv`
+    - `results/ai_mod_dev_vs_stronger_table.csv`
+  - Dev comparison summary (AI-modified `lambda=0.80` vs stronger `lambda=0.70`):
+    - ROUGE-1: `-0.0033` (weakens)
+    - ROUGE-2: `-0.0010` (stays similar)
+    - ROUGE-L: `-0.0009` (stays similar)
+  - Brief qualitative proxy checks:
+    - Coverage proxy (ROUGE-1 recall): `-0.0051` (weakens)
+    - Redundancy proxy (repeated unigram ratio, lower is better): `+0.0119` (weakens)
+    - Missing-info proxy (1 - ROUGE-L recall, lower is better): `+0.0002` (stays similar)
+  - Step 18 decision:
+    - `modify_or_reject` (do not keep `lambda=0.80` as final candidate)
 
 ### Task 19: Finalize the AI-modified system
-- [ ] Keep the approach that performs best on development data
-- [ ] Report the chosen hyperparameters clearly
-- [ ] Freeze the final design before testing the final test set
+- [x] Keep the approach that performs best on development data
+- [x] Report the chosen hyperparameters clearly
+- [x] Freeze the final design/config before touching the final test set
+- [x] Mark whether the AI-informed idea was accepted, modified, or rejected (for audit traceability)
+- Completed with:
+  - Script: `src/finalize_ai_modification.py`
+  - Finalization artifact: `results/ai_mod_finalization.json`
+  - Frozen config chosen from dev evidence:
+    - Method: `mmr_tfidf_sentence_selection`
+    - `lambda_relevance=0.70`
+    - `max_summary_sentences=3`
+  - Frozen dev run artifact for reproducibility:
+    - `results/mmr_ai_final_lambda_0_70_dev_predictions.jsonl`
+    - `results/mmr_ai_final_lambda_0_70_predictions_metadata.json`
+  - AI-informed status for audit:
+    - `modified_then_rejected_for_final_model` (tested `lambda=0.80` weakened dev results; final model keeps `0.70`)
 
 ### Task 20: Evaluate the AI-modified system on the test set
-- [ ] Generate final results for the AI-modified system
-- [ ] Save the comparison table
-- [ ] Record any gains or losses honestly
+- [x] Run one final test evaluation with the frozen AI-modified system
+- [x] Save one compact 3-way comparison table: baseline vs stronger vs AI-modified
+- [x] Record gains/losses/similarities honestly and explain likely causes
+- [x] If any stochastic component is introduced, report simple uncertainty handling (e.g., repeated runs or CI note)
+- Completed with:
+  - Scripts:
+    - `src/run_mmr_system.py` (frozen config test run)
+    - `src/evaluate_ai_modification_test.py` (Step 20 evaluator)
+  - Frozen AI-modified test outputs:
+    - `results/mmr_ai_final_lambda_0_70_test_predictions.jsonl`
+    - `results/mmr_ai_final_lambda_0_70_predictions_metadata.json`
+  - Step 20 evaluation outputs:
+    - `results/ai_mod_test_evaluation.json`
+    - `results/ai_mod_test_3way_comparison_table.csv`
+  - Test 3-way ROUGE comparison (AI-modified final):
+    - vs Baseline:
+      - R-1 `+0.0059` (improves)
+      - R-2 `+0.0011` (stays similar)
+      - R-L `+0.0005` (stays similar)
+    - vs Stronger system:
+      - R-1 `+0.0000` (stays similar)
+      - R-2 `+0.0000` (stays similar)
+      - R-L `+0.0000` (stays similar)
+  - Interpretation:
+    - AI-informed candidate `lambda=0.80` was rejected at dev stage; final frozen AI-modified config matches stronger system (`lambda=0.70`), so test metrics are identical to stronger system.
+  - Uncertainty handling note:
+    - Pipeline is deterministic for fixed data/config; repeated runs are not required.
 
 ## Phase 5: Technical Verification and AI Audit
 
