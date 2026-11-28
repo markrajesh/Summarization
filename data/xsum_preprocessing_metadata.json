@@ -1,0 +1,38 @@
+{
+  "created_at_utc": "2026-11-15T03:03:25.756462+00:00",
+  "seed": 42,
+  "input_files": {
+    "train": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_train.jsonl",
+    "dev": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_dev.jsonl",
+    "test": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_test.jsonl"
+  },
+  "output_files": {
+    "train": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_train_preprocessed.jsonl",
+    "dev": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_dev_preprocessed.jsonl",
+    "test": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_test_preprocessed.jsonl"
+  },
+  "stats_by_split": {
+    "train": {
+      "input_rows": 1400,
+      "output_rows": 1400,
+      "dropped_rows": 0
+    },
+    "dev": {
+      "input_rows": 300,
+      "output_rows": 300,
+      "dropped_rows": 0
+    },
+    "test": {
+      "input_rows": 300,
+      "output_rows": 300,
+      "dropped_rows": 0
+    }
+  },
+  "total_input_rows": 2000,
+  "total_output_rows": 2000,
+  "total_dropped_rows": 0,
+  "preprocessing": {
+    "text_normalization": "line break/tab cleanup, quote normalization, whitespace collapse",
+    "tokenizer": "nltk.sent_tokenize"
+  }
+}

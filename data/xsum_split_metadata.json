@@ -1,0 +1,22 @@
+{
+  "created_at_utc": "2026-11-15T03:02:17.801777+00:00",
+  "source_file": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_subset_2000.jsonl",
+  "seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "dev": 0.15,
+    "test": 0.15
+  },
+  "counts": {
+    "total": 2000,
+    "train": 1400,
+    "dev": 300,
+    "test": 300
+  },
+  "output_files": {
+    "train": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_train.jsonl",
+    "dev": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_dev.jsonl",
+    "test": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_test.jsonl",
+    "indices": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_split_indices.json"
+  }
+}
