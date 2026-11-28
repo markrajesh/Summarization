@@ -1,0 +1,49 @@
+{
+  "created_at_utc": "2026-11-28T14:54:04.450390+00:00",
+  "seed": 42,
+  "similarity_delta_threshold": 0.002,
+  "baseline_report": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\baseline_rouge_scores.json",
+  "mmr_report": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\mmr_rouge_scores.json",
+  "comparison_by_split": {
+    "dev": {
+      "rouge1": {
+        "baseline": 0.17584164460074253,
+        "mmr": 0.1825051288460121,
+        "delta_mmr_minus_baseline": 0.00666348424526958,
+        "status": "improves"
+      },
+      "rouge2": {
+        "baseline": 0.029760762168747578,
+        "mmr": 0.03171032221492073,
+        "delta_mmr_minus_baseline": 0.001949560046173155,
+        "status": "stays_similar"
+      },
+      "rougeL": {
+        "baseline": 0.11649982092372947,
+        "mmr": 0.11841826327397238,
+        "delta_mmr_minus_baseline": 0.0019184423502429104,
+        "status": "stays_similar"
+      }
+    },
+    "test": {
+      "rouge1": {
+        "baseline": 0.17092787616433608,
+        "mmr": 0.17684446720463867,
+        "delta_mmr_minus_baseline": 0.005916591040302593,
+        "status": "improves"
+      },
+      "rouge2": {
+        "baseline": 0.02990929054671407,
+        "mmr": 0.031046635807682663,
+        "delta_mmr_minus_baseline": 0.001137345260968592,
+        "status": "stays_similar"
+      },
+      "rougeL": {
+        "baseline": 0.1169382971683036,
+        "mmr": 0.11747201724539923,
+        "delta_mmr_minus_baseline": 0.000533720077095623,
+        "status": "stays_similar"
+      }
+    }
+  }
+}

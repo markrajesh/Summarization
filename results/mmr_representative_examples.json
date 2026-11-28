@@ -1,0 +1,56 @@
+[
+  {
+    "split": "dev",
+    "id": "35984255",
+    "num_article_sentences": 9,
+    "selected_sentence_indices": [
+      1,
+      5,
+      7
+    ],
+    "rejected_sentence_count": 6,
+    "selected_sentences": [
+      "Campaigners say the walk should be included alongside the 15 designated National Trails, which include the Pennine Way and the Cleveland Way.",
+      "Mr Sunak said: \"The Coast to Coast runs right through the heart of the Richmond constituency and some of the most beautiful scenery in the UK.",
+      "\"This is a walk that was rated as the second best walk in the world in a survey of expert opinion carried out by Country Walking magazine a few years ago and yet it has no official status."
+    ],
+    "prediction_summary": "Campaigners say the walk should be included alongside the 15 designated National Trails, which include the Pennine Way and the Cleveland Way. Mr Sunak said: \"The Coast to Coast runs right through the heart of the Richmond constituency and some of the most beautiful scenery in the UK. \"This is a walk that was rated as the second best walk in the world in a survey of expert opinion carried out by Country Walking magazine a few years ago and yet it has no official status.",
+    "reference_summary": "A campaign for the 190-mile Coast to Coast walk to be given official National Trail status has begun."
+  },
+  {
+    "split": "dev",
+    "id": "38517358",
+    "num_article_sentences": 15,
+    "selected_sentence_indices": [
+      7,
+      8,
+      11
+    ],
+    "rejected_sentence_count": 12,
+    "selected_sentences": [
+      "The offensive comes as government forces continue to battle IS militants for control of the northern city of Mosul.",
+      "On Wednesday, a senior Iraqi commander said 65-70% of eastern Mosul had been recaptured and that troops expected to reach the banks of the River Tigris in the city centre within days.",
+      "\"What we're finding is that the synchronized attacks present the enemy with more problems than they can solve, and the Iraqi security forces are making progress with the continued benefit of coalition strikes and advisers,\" Col John Dorrian told reporters on Wednesday."
+    ],
+    "prediction_summary": "The offensive comes as government forces continue to battle IS militants for control of the northern city of Mosul. On Wednesday, a senior Iraqi commander said 65-70% of eastern Mosul had been recaptured and that troops expected to reach the banks of the River Tigris in the city centre within days. \"What we're finding is that the synchronized attacks present the enemy with more problems than they can solve, and the Iraqi security forces are making progress with the continued benefit of coalition strikes and advisers,\" Col John Dorrian told reporters on Wednesday.",
+    "reference_summary": "The Iraqi military says it has launched a new offensive aimed at re-capturing western towns near the Syrian border from the jihadist group Islamic State."
+  },
+  {
+    "split": "dev",
+    "id": "36230397",
+    "num_article_sentences": 24,
+    "selected_sentence_indices": [
+      5,
+      19,
+      22
+    ],
+    "rejected_sentence_count": 21,
+    "selected_sentences": [
+      "The previous Welsh Government said it provided funding to charity Tenovus to help deliver a welfare benefits advice service for people to claim financial entitlements, which unlocked a further £2.2m in support after 9,000 people got in touch in 2014-15.",
+      "Macmillan Wales' head of services, Susan Morris, said: \"In Wales, 19,000 people are diagnosed with cancer every year and almost half the population is predicted to be diagnosed with cancer at some point in their lives by 2020.",
+      "Referring to the work of the previous Welsh Government, a spokesman said since the cancer patient experience survey was conducted in 2013 it had issued guidance to local health boards defining the role of the cancer key worker to improve the number of people \"signposted\" to financial advice and support."
+    ],
+    "prediction_summary": "The previous Welsh Government said it provided funding to charity Tenovus to help deliver a welfare benefits advice service for people to claim financial entitlements, which unlocked a further £2.2m in support after 9,000 people got in touch in 2014-15. Macmillan Wales' head of services, Susan Morris, said: \"In Wales, 19,000 people are diagnosed with cancer every year and almost half the population is predicted to be diagnosed with cancer at some point in their lives by 2020. Referring to the work of the previous Welsh Government, a spokesman said since the cancer patient experience survey was conducted in 2013 it had issued guidance to local health boards defining the role of the cancer key worker to improve the number of people \"signposted\" to financial advice and support.",
+    "reference_summary": "Most people in Wales cannot financially afford to get cancer because of the increased living costs, a cancer charity has said."
+  }
+]

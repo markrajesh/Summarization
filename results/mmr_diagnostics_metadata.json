@@ -1,0 +1,34 @@
+{
+  "created_at_utc": "2026-11-28T14:52:40.907400+00:00",
+  "seed": 42,
+  "method": "mmr_tfidf_sentence_selection",
+  "config": {
+    "lambda_relevance": 0.7,
+    "max_summary_sentences": 3
+  },
+  "input_files": {
+    "train": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_train_preprocessed.jsonl",
+    "dev": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_dev_preprocessed.jsonl",
+    "test": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_test_preprocessed.jsonl"
+  },
+  "output_diagnostic_files": {
+    "train": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\mmr_train_diagnostics.jsonl",
+    "dev": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\mmr_dev_diagnostics.jsonl",
+    "test": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\mmr_test_diagnostics.jsonl"
+  },
+  "representative_examples_file": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\mmr_representative_examples.json",
+  "stats_by_split": {
+    "train": {
+      "input_rows": 1400,
+      "diagnostic_rows": 1400
+    },
+    "dev": {
+      "input_rows": 300,
+      "diagnostic_rows": 300
+    },
+    "test": {
+      "input_rows": 300,
+      "diagnostic_rows": 300
+    }
+  }
+}

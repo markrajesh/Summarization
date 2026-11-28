@@ -1,0 +1,25 @@
+{
+  "created_at_utc": "2026-11-28T14:45:27.554811+00:00",
+  "seed": 42,
+  "metric_definition": "Average ROUGE F1 with stemming across examples",
+  "prediction_files": {
+    "dev": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\baseline_tfidf_dev_predictions.jsonl",
+    "test": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\baseline_tfidf_test_predictions.jsonl"
+  },
+  "example_counts": {
+    "dev": 300,
+    "test": 300
+  },
+  "metrics_by_split": {
+    "dev": {
+      "rouge1": 0.17584164460074253,
+      "rouge2": 0.029760762168747578,
+      "rougeL": 0.11649982092372947
+    },
+    "test": {
+      "rouge1": 0.17092787616433608,
+      "rouge2": 0.02990929054671407,
+      "rougeL": 0.1169382971683036
+    }
+  }
+}

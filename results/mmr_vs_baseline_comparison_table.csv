@@ -1,0 +1,7 @@
+split,metric,baseline_f1,mmr_f1,delta_mmr_minus_baseline,status
+dev,rouge1,0.175842,0.182505,0.006663,improves
+dev,rouge2,0.029761,0.031710,0.001950,stays_similar
+dev,rougeL,0.116500,0.118418,0.001918,stays_similar
+test,rouge1,0.170928,0.176844,0.005917,improves
+test,rouge2,0.029909,0.031047,0.001137,stays_similar
+test,rougeL,0.116938,0.117472,0.000534,stays_similar

@@ -1,0 +1,25 @@
+{
+  "created_at_utc": "2026-11-28T14:54:04.449397+00:00",
+  "seed": 42,
+  "metric_definition": "Average ROUGE F1 with stemming across examples",
+  "prediction_files": {
+    "dev": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\mmr_dev_predictions.jsonl",
+    "test": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\mmr_test_predictions.jsonl"
+  },
+  "example_counts": {
+    "dev": 300,
+    "test": 300
+  },
+  "metrics_by_split": {
+    "dev": {
+      "rouge1": 0.1825051288460121,
+      "rouge2": 0.03171032221492073,
+      "rougeL": 0.11841826327397238
+    },
+    "test": {
+      "rouge1": 0.17684446720463867,
+      "rouge2": 0.031046635807682663,
+      "rougeL": 0.11747201724539923
+    }
+  }
+}
