@@ -40,10 +40,31 @@ class SplitStats:
 
 
 def _ensure_nltk_tokenizer() -> None:
-    try:
-        nltk.data.find("tokenizers/punkt")
-    except LookupError:
+    """Download the sentence tokenizer data required by the installed NLTK version."""
+    resources = ("tokenizers/punkt_tab", "tokenizers/punkt")
+    missing = False
+
+    for resource in resources:
+        try:
+            nltk.data.find(resource)
+        except LookupError:
+            missing = True
+
+    if missing:
+        # Newer NLTK releases require punkt_tab; punkt is kept for compatibility.
+        nltk.download("punkt_tab", quiet=True)
         nltk.download("punkt", quiet=True)
+
+    try:
+        nltk.data.find("tokenizers/punkt_tab")
+    except LookupError:
+        try:
+            nltk.data.find("tokenizers/punkt")
+        except LookupError:
+            raise RuntimeError(
+                "NLTK sentence tokenizer data is unavailable. "
+                "Run: python -c \"import nltk; nltk.download('punkt_tab'); nltk.download('punkt')\""
+            )
 
 
 def _normalize_text(text: str) -> str:
