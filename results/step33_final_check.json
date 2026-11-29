@@ -1,0 +1,175 @@
+{
+  "created_at_utc": "2026-11-28T16:53:05.653848+00:00",
+  "task": "step_33_run_final_check",
+  "overall_status": "pass",
+  "total_checks": 33,
+  "passed_checks": 33,
+  "failed_checks": 0,
+  "checks": [
+    {
+      "check_id": "report_section_problem_and_system_overview",
+      "status": "pass",
+      "detail": "Found required section: ## Problem and System Overview"
+    },
+    {
+      "check_id": "report_section_methodology",
+      "status": "pass",
+      "detail": "Found required section: ## Methodology"
+    },
+    {
+      "check_id": "report_section_experimental_setup",
+      "status": "pass",
+      "detail": "Found required section: ## Experimental Setup"
+    },
+    {
+      "check_id": "report_section_results_and_comparison",
+      "status": "pass",
+      "detail": "Found required section: ## Results and Comparison"
+    },
+    {
+      "check_id": "report_section_ai-copilot_audit_and_technical_verification",
+      "status": "pass",
+      "detail": "Found required section: ## AI-Copilot Audit and Technical Verification"
+    },
+    {
+      "check_id": "report_section_error___failure_analysis",
+      "status": "pass",
+      "detail": "Found required section: ## Error / Failure Analysis"
+    },
+    {
+      "check_id": "report_section_depth_experiment,_conclusion,_and_contribution",
+      "status": "pass",
+      "detail": "Found required section: ## Depth Experiment, Conclusion, and Contribution"
+    },
+    {
+      "check_id": "report_mentions_required_metrics",
+      "status": "pass",
+      "detail": "Report includes ROUGE-1/2/L metrics."
+    },
+    {
+      "check_id": "consistent_final_split_test",
+      "status": "pass",
+      "detail": "Report and Step 29 summary both use test split for final comparison."
+    },
+    {
+      "check_id": "notebook_contains_src_prepare_dataset_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/prepare_dataset.py"
+    },
+    {
+      "check_id": "notebook_contains_src_create_data_split_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/create_data_split.py"
+    },
+    {
+      "check_id": "notebook_contains_src_preprocess_data_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/preprocess_data.py"
+    },
+    {
+      "check_id": "notebook_contains_src_tfidf_baseline_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/tfidf_baseline.py"
+    },
+    {
+      "check_id": "notebook_contains_src_evaluate_baseline_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/evaluate_baseline.py"
+    },
+    {
+      "check_id": "notebook_contains_src_run_mmr_system_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/run_mmr_system.py"
+    },
+    {
+      "check_id": "notebook_contains_src_generate_mmr_diagnostics_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/generate_mmr_diagnostics.py"
+    },
+    {
+      "check_id": "notebook_contains_src_evaluate_mmr_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/evaluate_mmr.py"
+    },
+    {
+      "check_id": "notebook_contains_src_record_ai_step16_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/record_ai_step16.py"
+    },
+    {
+      "check_id": "notebook_contains_src_evaluate_ai_modification_dev_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/evaluate_ai_modification_dev.py"
+    },
+    {
+      "check_id": "notebook_contains_src_finalize_ai_modification_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/finalize_ai_modification.py"
+    },
+    {
+      "check_id": "notebook_contains_src_evaluate_ai_modification_test_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/evaluate_ai_modification_test.py"
+    },
+    {
+      "check_id": "notebook_contains_src_select_step21_verification_claim_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/select_step21_verification_claim.py"
+    },
+    {
+      "check_id": "notebook_contains_src_verify_step22_mmr_claim_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/verify_step22_mmr_claim.py"
+    },
+    {
+      "check_id": "notebook_contains_src_build_step23_ai_decision_record_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/build_step23_ai_decision_record.py"
+    },
+    {
+      "check_id": "notebook_contains_src_select_step24_representative_examples_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/select_step24_representative_examples.py"
+    },
+    {
+      "check_id": "notebook_contains_src_group_step25_failure_categories_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/group_step25_failure_categories.py"
+    },
+    {
+      "check_id": "notebook_contains_src_analyze_step26_failure_cases_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/analyze_step26_failure_cases.py"
+    },
+    {
+      "check_id": "notebook_contains_src_compare_step27_ai_vs_human_diagnosis_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/compare_step27_ai_vs_human_diagnosis.py"
+    },
+    {
+      "check_id": "notebook_contains_src_run_step28_depth_experiment_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/run_step28_depth_experiment.py"
+    },
+    {
+      "check_id": "notebook_contains_src_prepare_step29_comparison_table_py",
+      "status": "pass",
+      "detail": "Notebook includes command: src/prepare_step29_comparison_table.py"
+    },
+    {
+      "check_id": "consistent_test_row_counts",
+      "status": "pass",
+      "detail": "All test evaluation row counts are consistent at 300 examples."
+    },
+    {
+      "check_id": "step29_has_expected_metrics",
+      "status": "pass",
+      "detail": "Step 29 summary contains rouge1/rouge2/rougeL rows."
+    },
+    {
+      "check_id": "required_artifacts_present",
+      "status": "pass",
+      "detail": "All required Step 22-29 artifacts are present."
+    }
+  ]
+}

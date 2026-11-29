@@ -1,0 +1,126 @@
+{
+  "created_at_utc": "2026-11-28T16:32:46.602691+00:00",
+  "task": "step_25_group_failures_into_categories",
+  "input_file": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\step24_representative_test_examples.json",
+  "selection_basis_note": "Failure set comes from Step 24 representative test selection using bottom composite-ROUGE band.",
+  "category_rules": {
+    "compression_mismatch": "prediction_to_reference_token_ratio >= 2.5",
+    "focus_mismatch_low_overlap": "content_overlap_recall < 0.35 OR rouge1_f1 < 0.08",
+    "long_document_salience_drift": "num_article_sentences >= 35 AND selected_index_span >= 15"
+  },
+  "category_definitions": {
+    "compression_mismatch": "Predicted extractive summary is much longer than the concise reference (prediction/reference token ratio >= 2.5), indicating poor compression.",
+    "focus_mismatch_low_overlap": "Predicted summary under-covers reference key content (low content-token overlap recall or very low ROUGE-1), indicating focus drift.",
+    "long_document_salience_drift": "On long articles, selected sentences are widely separated and may track local details instead of the global headline claim (num sentences >= 35 and selected span >= 15).",
+    "other_failure": "Fallback category when no primary rule fires."
+  },
+  "failure_count": 3,
+  "category_counts": {
+    "compression_mismatch": 3,
+    "focus_mismatch_low_overlap": 3,
+    "long_document_salience_drift": 3
+  },
+  "recurring_categories": [
+    "compression_mismatch",
+    "focus_mismatch_low_overlap",
+    "long_document_salience_drift"
+  ],
+  "failures": [
+    {
+      "id": "38365711",
+      "num_article_sentences": 80,
+      "selected_sentence_indices": [
+        18,
+        51,
+        62
+      ],
+      "selected_index_span": 44,
+      "reference_summary": "It was the year when sport simply never paused for breath.",
+      "prediction_summary": "If the success of Chris Coleman's side in the immediate aftermath of Brexit acted as a unifying force at a time of division in Britain, over in the US, sport and politics were truly colliding. He finally revealed to a parliamentary committee that the infamous Jiffy bag contained a mere decongestant, but plenty of questions remain and the reputation of both his team and the sport's governing body has taken a battering. By this point, the beleaguered FA - along with those of us trying to somehow keep up with a decade's worth of crises crammed into just a few months - must have been hoping that the annual soap-opera of the Premier League would finally win back control of the sports news agenda.",
+      "rouge": {
+        "rouge1_f1": 0.029197080291970802,
+        "rouge2_f1": 0.0,
+        "rougeL_f1": 0.029197080291970802,
+        "composite_f1_mean": 0.019464720194647202
+      },
+      "derived_metrics": {
+        "reference_token_count": 11,
+        "prediction_token_count": 123,
+        "prediction_to_reference_token_ratio": 11.181818181818182,
+        "reference_content_unique_count": 7,
+        "prediction_content_unique_count": 77,
+        "content_overlap_unique_count": 1,
+        "content_overlap_recall": 0.14285714285714285
+      },
+      "assigned_categories": [
+        "compression_mismatch",
+        "focus_mismatch_low_overlap",
+        "long_document_salience_drift"
+      ]
+    },
+    {
+      "id": "38954676",
+      "num_article_sentences": 39,
+      "selected_sentence_indices": [
+        8,
+        19,
+        34
+      ],
+      "selected_index_span": 26,
+      "reference_summary": "You're tired and stiff after a long flight and you can't wait to land.",
+      "prediction_summary": "Now air traffic controllers, using predictive analytics software called iFacts, will be able to predict the path of aircraft as much as 18 minutes in advance, says Mr Daykin. The new system will have to handle a huge increase in real-time data, so Nats is building its own private cloud. This means that \"each member state still has to develop its own ATM system so it's fit for purpose to meet not only the technological vision of the SES, but also manage the forecast traffic growth which all EU nations will experience,\" says Ms Turner.",
+      "rouge": {
+        "rouge1_f1": 0.035398230088495575,
+        "rouge2_f1": 0.0,
+        "rougeL_f1": 0.035398230088495575,
+        "composite_f1_mean": 0.02359882005899705
+      },
+      "derived_metrics": {
+        "reference_token_count": 14,
+        "prediction_token_count": 96,
+        "prediction_to_reference_token_ratio": 6.857142857142857,
+        "reference_content_unique_count": 10,
+        "prediction_content_unique_count": 64,
+        "content_overlap_unique_count": 0,
+        "content_overlap_recall": 0.0
+      },
+      "assigned_categories": [
+        "compression_mismatch",
+        "focus_mismatch_low_overlap",
+        "long_document_salience_drift"
+      ]
+    },
+    {
+      "id": "39153041",
+      "num_article_sentences": 84,
+      "selected_sentence_indices": [
+        2,
+        29,
+        51
+      ],
+      "selected_index_span": 49,
+      "reference_summary": "Scottish government plans to cut Air Passenger Duty have hit mid-flight turbulence.",
+      "prediction_summary": "One of the reasons that there is disquiet is that ministers want MSPs to pass a law on the principles of how a change in APD could be delivered but without setting out the extent of the cut. If APD is cut in Scotland, what might it do to take aviation business from the rest of the UK? The opposition party goes on to argue that, with tight finances, this should not be a priority for tax cutting, as it would mean a cut in revenue for public services.",
+      "rouge": {
+        "rouge1_f1": 0.0392156862745098,
+        "rouge2_f1": 0.0,
+        "rougeL_f1": 0.0392156862745098,
+        "composite_f1_mean": 0.026143790849673203
+      },
+      "derived_metrics": {
+        "reference_token_count": 13,
+        "prediction_token_count": 89,
+        "prediction_to_reference_token_ratio": 6.846153846153846,
+        "reference_content_unique_count": 11,
+        "prediction_content_unique_count": 48,
+        "content_overlap_unique_count": 1,
+        "content_overlap_recall": 0.09090909090909091
+      },
+      "assigned_categories": [
+        "compression_mismatch",
+        "focus_mismatch_low_overlap",
+        "long_document_salience_drift"
+      ]
+    }
+  ]
+}

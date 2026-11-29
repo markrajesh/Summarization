@@ -1,0 +1,34 @@
+check_id,status,detail
+report_section_problem_and_system_overview,pass,Found required section: ## Problem and System Overview
+report_section_methodology,pass,Found required section: ## Methodology
+report_section_experimental_setup,pass,Found required section: ## Experimental Setup
+report_section_results_and_comparison,pass,Found required section: ## Results and Comparison
+report_section_ai-copilot_audit_and_technical_verification,pass,Found required section: ## AI-Copilot Audit and Technical Verification
+report_section_error___failure_analysis,pass,Found required section: ## Error / Failure Analysis
+"report_section_depth_experiment,_conclusion,_and_contribution",pass,"Found required section: ## Depth Experiment, Conclusion, and Contribution"
+report_mentions_required_metrics,pass,Report includes ROUGE-1/2/L metrics.
+consistent_final_split_test,pass,Report and Step 29 summary both use test split for final comparison.
+notebook_contains_src_prepare_dataset_py,pass,Notebook includes command: src/prepare_dataset.py
+notebook_contains_src_create_data_split_py,pass,Notebook includes command: src/create_data_split.py
+notebook_contains_src_preprocess_data_py,pass,Notebook includes command: src/preprocess_data.py
+notebook_contains_src_tfidf_baseline_py,pass,Notebook includes command: src/tfidf_baseline.py
+notebook_contains_src_evaluate_baseline_py,pass,Notebook includes command: src/evaluate_baseline.py
+notebook_contains_src_run_mmr_system_py,pass,Notebook includes command: src/run_mmr_system.py
+notebook_contains_src_generate_mmr_diagnostics_py,pass,Notebook includes command: src/generate_mmr_diagnostics.py
+notebook_contains_src_evaluate_mmr_py,pass,Notebook includes command: src/evaluate_mmr.py
+notebook_contains_src_record_ai_step16_py,pass,Notebook includes command: src/record_ai_step16.py
+notebook_contains_src_evaluate_ai_modification_dev_py,pass,Notebook includes command: src/evaluate_ai_modification_dev.py
+notebook_contains_src_finalize_ai_modification_py,pass,Notebook includes command: src/finalize_ai_modification.py
+notebook_contains_src_evaluate_ai_modification_test_py,pass,Notebook includes command: src/evaluate_ai_modification_test.py
+notebook_contains_src_select_step21_verification_claim_py,pass,Notebook includes command: src/select_step21_verification_claim.py
+notebook_contains_src_verify_step22_mmr_claim_py,pass,Notebook includes command: src/verify_step22_mmr_claim.py
+notebook_contains_src_build_step23_ai_decision_record_py,pass,Notebook includes command: src/build_step23_ai_decision_record.py
+notebook_contains_src_select_step24_representative_examples_py,pass,Notebook includes command: src/select_step24_representative_examples.py
+notebook_contains_src_group_step25_failure_categories_py,pass,Notebook includes command: src/group_step25_failure_categories.py
+notebook_contains_src_analyze_step26_failure_cases_py,pass,Notebook includes command: src/analyze_step26_failure_cases.py
+notebook_contains_src_compare_step27_ai_vs_human_diagnosis_py,pass,Notebook includes command: src/compare_step27_ai_vs_human_diagnosis.py
+notebook_contains_src_run_step28_depth_experiment_py,pass,Notebook includes command: src/run_step28_depth_experiment.py
+notebook_contains_src_prepare_step29_comparison_table_py,pass,Notebook includes command: src/prepare_step29_comparison_table.py
+consistent_test_row_counts,pass,All test evaluation row counts are consistent at 300 examples.
+step29_has_expected_metrics,pass,Step 29 summary contains rouge1/rouge2/rougeL rows.
+required_artifacts_present,pass,All required Step 22-29 artifacts are present.

@@ -1,0 +1,4 @@
+split,metric,baseline_f1,stronger_f1,ai_modified_f1,delta_ai_minus_baseline,status_vs_baseline,delta_ai_minus_stronger,status_vs_stronger,short_interpretation
+test,rouge1,0.170928,0.176844,0.176844,0.005917,improves,0.000000,stays_similar,AI-modified improves this metric by +0.0059 vs baseline.
+test,rouge2,0.029909,0.031047,0.031047,0.001137,stays_similar,0.000000,stays_similar,AI-modified is similar to baseline (+0.0011).
+test,rougeL,0.116938,0.117472,0.117472,0.000534,stays_similar,0.000000,stays_similar,AI-modified is similar to baseline (+0.0005).

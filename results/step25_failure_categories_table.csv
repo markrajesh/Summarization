@@ -1,0 +1,4 @@
+id,assigned_categories,num_article_sentences,selected_sentence_indices,selected_index_span,composite_f1_mean,rouge1_f1,prediction_to_reference_token_ratio,content_overlap_recall
+38365711,compression_mismatch|focus_mismatch_low_overlap|long_document_salience_drift,80,"[18, 51, 62]",44,0.019465,0.029197,11.181818,0.142857
+38954676,compression_mismatch|focus_mismatch_low_overlap|long_document_salience_drift,39,"[8, 19, 34]",26,0.023599,0.035398,6.857143,0.000000
+39153041,compression_mismatch|focus_mismatch_low_overlap|long_document_salience_drift,84,"[2, 29, 51]",49,0.026144,0.039216,6.846154,0.090909

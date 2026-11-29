@@ -1,0 +1,60 @@
+{
+  "created_at_utc": "2026-11-28T16:36:13.775215+00:00",
+  "task": "step_27_compare_ai_vs_human_diagnosis",
+  "input_file": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\results\\step26_detailed_case_analysis.json",
+  "selection_method": "Choose the lowest composite-F1 failure case from Step 26 for one deep comparison.",
+  "selected_case": {
+    "id": "38365711",
+    "rouge": {
+      "rouge1_f1": 0.029197080291970802,
+      "rouge2_f1": 0.0,
+      "rougeL_f1": 0.029197080291970802,
+      "composite_f1_mean": 0.019464720194647202
+    },
+    "failure_categories": [
+      "compression_mismatch",
+      "focus_mismatch_low_overlap",
+      "long_document_salience_drift"
+    ]
+  },
+  "ai_diagnosis": {
+    "role": "design_critic_for_error_analysis",
+    "prompt": "Given this failed summarization case and its diagnostics, identify likely failure causes and recommend one practical model-side fix.",
+    "response_summary_points": [
+      "The extractive output is far longer than the reference, so compression control is insufficient.",
+      "Low overlap with the reference indicates focus drift: selected sentences capture related details but miss the headline claim.",
+      "Long document length likely amplifies salience drift because sentence selection spans distant sections."
+    ],
+    "recommended_fix": "Add dynamic summary-length control plus global-focus boosting to reduce over-long, off-focus extracts."
+  },
+  "human_diagnosis": {
+    "evidence_based_cause": "fixed 3-sentence extractive output over-generates length relative to single-sentence reference; sentence scoring favored lexical salience not aligned to reference headline focus; for long documents, selected sentences span distant regions and capture local details.",
+    "evidence_sources": [
+      "Step 25 derived failure metrics",
+      "Step 26 selection-step diagnostics",
+      "ROUGE profile for this case"
+    ],
+    "recommended_improvements": [
+      "Add dynamic summary-length control (1 sentence for short headline-like references, else 2-3).",
+      "Add title/query-style focus term boosting so sentence relevance tracks global article thesis.",
+      "Introduce section-aware or positional regularization to reduce drift toward scattered local details."
+    ]
+  },
+  "comparison": {
+    "alignment_status": "align",
+    "aligned_themes": [
+      "compression_mismatch",
+      "focus_mismatch_low_overlap",
+      "long_document_salience_drift"
+    ],
+    "differences": {
+      "ai_extra_emphasis": [
+        "AI diagnosis is concise and directionally correct, but less explicit about thresholded evidence."
+      ],
+      "human_extra_emphasis": [
+        "Human diagnosis is explicitly anchored to measured thresholds and selection-step evidence."
+      ]
+    },
+    "final_statement": "AI and human diagnoses align on major failure drivers; human analysis adds stricter evidence linkage to measured diagnostics."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "created_at_utc": "2026-11-28T16:39:59.768648+00:00",
+  "task": "step_28_depth_experiment",
+  "split": "dev",
+  "input_file": "C:\\Users\\markr\\OneDrive\\Mark\\MasterinAI\\Fall2026\\MHE-2\\data\\xsum_dev_preprocessed.jsonl",
+  "factor": "max_summary_sentences",
+  "fixed_settings": {
+    "method": "mmr_tfidf_sentence_selection",
+    "lambda_relevance": 0.7
+  },
+  "hypothesis": "Reducing extracted sentence count from 3 to 1-2 should improve compression and focus, but may reduce coverage; increasing beyond 3 may increase coverage but hurt precision.",
+  "results": [
+    {
+      "max_summary_sentences": 1,
+      "rouge": {
+        "rouge1": 0.19926194395276428,
+        "rouge2": 0.028538111690223918,
+        "rougeL": 0.14242334110647523
+      },
+      "avg_prediction_tokens": 29.346666666666668,
+      "avg_reference_tokens": 21.233333333333334,
+      "avg_prediction_to_reference_token_ratio": 1.3821036106750393,
+      "avg_selected_sentence_count": 1.0
+    },
+    {
+      "max_summary_sentences": 2,
+      "rouge": {
+        "rouge1": 0.19946121967557578,
+        "rouge2": 0.031354849843007626,
+        "rougeL": 0.13024627905080546
+      },
+      "avg_prediction_tokens": 54.34,
+      "avg_reference_tokens": 21.233333333333334,
+      "avg_prediction_to_reference_token_ratio": 2.559183673469388,
+      "avg_selected_sentence_count": 1.9933333333333334
+    },
+    {
+      "max_summary_sentences": 3,
+      "rouge": {
+        "rouge1": 0.1825051288460121,
+        "rouge2": 0.03171032221492073,
+        "rougeL": 0.11841826327397238
+      },
+      "avg_prediction_tokens": 78.66666666666667,
+      "avg_reference_tokens": 21.233333333333334,
+      "avg_prediction_to_reference_token_ratio": 3.704866562009419,
+      "avg_selected_sentence_count": 2.9766666666666666
+    },
+    {
+      "max_summary_sentences": 4,
+      "rouge": {
+        "rouge1": 0.168379630192829,
+        "rouge2": 0.03089752780557891,
+        "rougeL": 0.10816872845738021
+      },
+      "avg_prediction_tokens": 101.38666666666667,
+      "avg_reference_tokens": 21.233333333333334,
+      "avg_prediction_to_reference_token_ratio": 4.774882260596546,
+      "avg_selected_sentence_count": 3.933333333333333
+    }
+  ],
+  "decision_summary": {
+    "best_by_rouge1": {
+      "max_summary_sentences": 2,
+      "rouge1_f1": 0.19946121967557578
+    },
+    "best_by_rougeL": {
+      "max_summary_sentences": 1,
+      "rougeL_f1": 0.14242334110647523
+    },
+    "interpretation": "This depth experiment isolates summary length only and shows the trade-off between coverage metrics and compression ratio on dev data."
+  }
+}
